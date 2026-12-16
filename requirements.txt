@@ -1,4 +1,7 @@
 streamlit
+langchain==1.7.0
+langchain-core
+langgraph
 langchain-google-genai
 pandas
 pypdf
